@@ -9,6 +9,7 @@ Ce document constitue le rapport du projet. Il est composé de la structure suiv
 3. [Méthodes](https://github.com/paulserreku/NiigataYake/wiki/3.-Méthodes)
 4. [Résultats](https://github.com/paulserreku/NiigataYake/wiki/5.-Résultats)
 5. [Discussion](https://github.com/paulserreku/NiigataYake/wiki/5.-Discussion)
+6. [Script](https://github.com/paulserreku/NiigataYake/wiki/5.-Script)
 
 
 ![Volcan Niigata Yake Yama](https://s3-us-west-1.amazonaws.com/peakery-media/images/items/main/cache/yake-yama-3-0.jpg.910x680_q95.jpg)
