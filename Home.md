@@ -9,7 +9,7 @@ Ce document constitue le rapport du projet. Il est composé de la structure suiv
 3. [Données](https://github.com/paulserreku/NiigataYake/wiki/3.-Donn%C3%A9es)
 4. [Méthodes](https://github.com/paulserreku/NiigataYake/wiki/4.-M%C3%A9thodes-utilis%C3%A9es)
 5. [Résultats](https://github.com/paulserreku/NiigataYake/wiki/5.-Résultats)
-6. [Discussion](https://github.com/paulserreku/NiigataYake/wiki/5.-Discussion)
+6. [Discussion](https://github.com/paulserreku/NiigataYake/wiki/6.-Discussion)
 7. [Script](https://github.com/paulserreku/NiigataYake/wiki/7.-Script)
 
 
