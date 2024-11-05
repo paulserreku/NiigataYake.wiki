@@ -1,4 +1,4 @@
-:mount_fuji: Bienvenue sur le Wiki du projet NiigataYake ! :mount_fuji:
+:mount_fuji: Bienvenue sur le Wiki du projet NiigataYake !
 
 Ce document constitue le rapport du projet. Il est composé de la structure suivante :
 
